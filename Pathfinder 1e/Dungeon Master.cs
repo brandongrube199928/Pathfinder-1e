@@ -2,9 +2,12 @@
 using System.Collections.Generic;
 using System.Text;
 
+// The initial input module creates the CSV, but the form displays that CSV and overwrites it on exit.
+
 namespace Pathfinder_1e
 {
     // Account for uppercase and lower case inputted values
+    // The initial input module creates the CSV, but the form displays that CSV and overwrites it on exit.
     Strength = Str
     
     class Dungeon_Master
